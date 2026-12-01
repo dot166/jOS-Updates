@@ -1,7 +1,4 @@
-2026112900
+2026120100
 
-Note: Installer file for oriole is missing due to githubs`s file size limit, if you are installing this build for oriole on a new device, please use an older build and update
-
-Last ever release for oriole
-add deprecation notice for oriole, inherited from upstream, modified to explain that i am not building for it anymore
-update to GrapheneOS 2026112700 (Android 17)
+update to GrapheneOS 2026113000 (Android 17)
+try to fix smartspace calendar
